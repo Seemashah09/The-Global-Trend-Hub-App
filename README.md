@@ -1,0 +1,1 @@
+# The-Global-Trend-Hub-App
